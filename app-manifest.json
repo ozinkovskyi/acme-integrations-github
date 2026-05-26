@@ -1,0 +1,31 @@
+{
+  "name": "Acme Workflow",
+  "url": "https://app.acmeworkflow.example",
+  "description": "Trigger Acme workflows from PRs + post run status as PR check runs.",
+  "public": false,
+  "default_events": [
+    "issue_comment",
+    "pull_request",
+    "pull_request_review",
+    "check_run",
+    "check_suite",
+    "push"
+  ],
+  "default_permissions": {
+    "checks": "write",
+    "contents": "read",
+    "issues": "write",
+    "metadata": "read",
+    "pull_requests": "write",
+    "statuses": "write"
+  },
+  "request_oauth_on_install": false,
+  "redirect_url": "https://github.acmeworkflow.example/oauth/callback",
+  "callback_urls": [
+    "https://github.acmeworkflow.example/webhook"
+  ],
+  "setup_url": "https://app.acmeworkflow.example/integrations/github/setup",
+  "hook_attributes": {
+    "url": "https://github.acmeworkflow.example/webhook"
+  }
+}
