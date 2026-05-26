@@ -43,3 +43,7 @@ The app reads this file at the head of every push/PR. Validation rules:
 GitHub org settings → **Integrations** → **GitHub Apps** → **Acme Workflow** → **Uninstall**.
 
 This revokes all installation tokens. Our internal record of the installation is removed within 24h by the cleanup cron.
+
+## Forking the .acme/workflows.yml format
+
+The schema is documented under JSON-schema at https://acmeworkflow.example/schemas/workflows-yml.json. We validate uploads against it; invalid configs produce a PR comment instead of silently dropping events.
